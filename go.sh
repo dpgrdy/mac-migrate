@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Mac M1 migration bootstrap — run with:
-#   bash <(curl -fsSL https://raw.githubusercontent.com/dpgrdy/mac-migrate/main/go.sh)
+#   bash <(curl -fsSL https://raw.githubusercontent.com/dpgrdy/mac-migrate/master/go.sh)
 #
 # Three interactive prompts:
 #   1. gh auth login → browser OAuth

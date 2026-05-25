@@ -6,7 +6,7 @@ One-liner Windows → Mac M1 setup for personal projects.
 
 On the Mac (Terminal.app):
 
-    bash <(curl -fsSL https://raw.githubusercontent.com/dpgrdy/mac-migrate/main/go.sh)
+    bash <(curl -fsSL https://raw.githubusercontent.com/dpgrdy/mac-migrate/master/go.sh)
 
 Three interactive prompts during the run:
 
